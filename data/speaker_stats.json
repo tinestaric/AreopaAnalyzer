@@ -2,7 +2,7 @@
   "speakers": [
     {
       "name": "Luc van Vugt",
-      "appearances": 5,
+      "appearances": 4,
       "videos": [
         {
           "title": "On lightning-fast test automation, SOLIDized code and a revised test plan",
@@ -12,7 +12,7 @@
         {
           "title": "Automated Testing (with) Permissions",
           "url": "https://youtube.com/watch?v=mUeRmDVHZRk",
-          "views": 448
+          "views": 450
         },
         {
           "title": "Why bother about test automation on customer projects? You can’t sell that!",
@@ -23,27 +23,17 @@
           "title": "Preparing your BC upgrade – A panel discussion",
           "url": "https://youtube.com/watch?v=kzZclu7vqF4",
           "views": 778
-        },
-        {
-          "title": "Upgrade to BC - How do you do that",
-          "url": "https://youtube.com/watch?v=CwacefCj3rc",
-          "views": 686
         }
       ]
     },
     {
       "name": "Arend-Jan Kauffmann",
-      "appearances": 4,
+      "appearances": 3,
       "videos": [
         {
           "title": "OAuth authentication with Business Central APIs",
           "url": "https://youtube.com/watch?v=yeKRuw9MtSQ",
-          "views": 5149
-        },
-        {
-          "title": "Let’s talk about tools to test APIs!",
-          "url": "https://youtube.com/watch?v=g6GxYnz5qsU",
-          "views": 493
+          "views": 5153
         },
         {
           "title": "What's new in Business Central 2020 Wave 1 YouTube",
@@ -53,13 +43,13 @@
         {
           "title": "Working with APIs",
           "url": "https://youtube.com/watch?v=-BLNMTf7r5k",
-          "views": 3132
+          "views": 3133
         }
       ]
     },
     {
       "name": "Tobias Fenster",
-      "appearances": 4,
+      "appearances": 3,
       "videos": [
         {
           "title": "Calculating Azure Cost by Using Pricing API, a Command Line Tool and Excel",
@@ -72,35 +62,9 @@
           "views": 2846
         },
         {
-          "title": "Interfaces in AL",
-          "url": "https://youtube.com/watch?v=h9sE_u0r5Eo",
-          "views": 871
-        },
-        {
           "title": "Dynamically scaling BC containers on Docker Swarm using Azure SQL",
           "url": "https://youtube.com/watch?v=daALMP6KPCI",
           "views": 396
-        }
-      ]
-    },
-    {
-      "name": "Dmitry Katson",
-      "appearances": 3,
-      "videos": [
-        {
-          "title": "Art of Docs Fast Building with MkDocs, GitHub & ChatGPT",
-          "url": "https://youtube.com/watch?v=tMsO0aX91_Q",
-          "views": 582
-        },
-        {
-          "title": "Developing Generative AI for Extensions with the Copilot Tool",
-          "url": "https://youtube.com/watch?v=Xa8pjUqwfeo",
-          "views": 1059
-        },
-        {
-          "title": "Enums in Business Central",
-          "url": "https://youtube.com/watch?v=jTV70Rdk5Pc",
-          "views": 985
         }
       ]
     },
@@ -111,7 +75,7 @@
         {
           "title": "AI Enabled Delivery for Consultants",
           "url": "https://youtube.com/watch?v=IDYhxt-8ImI",
-          "views": 316
+          "views": 320
         },
         {
           "title": "Microsoft Copilot and AI: Finding a fit to business scenarios",
@@ -153,18 +117,34 @@
       ]
     },
     {
-      "name": "Jeremy Vyska",
+      "name": "Dmitry Katson",
       "appearances": 2,
       "videos": [
         {
-          "title": "Markdown's Magical Mermaid",
-          "url": "https://youtube.com/watch?v=vJXsMHti1qU",
-          "views": 363
+          "title": "Art of Docs Fast Building with MkDocs, GitHub & ChatGPT",
+          "url": "https://youtube.com/watch?v=tMsO0aX91_Q",
+          "views": 582
         },
         {
-          "title": "VS Code: Not *AL* Extensions",
-          "url": "https://youtube.com/watch?v=MNdsxzipP90",
-          "views": 399
+          "title": "Developing Generative AI for Extensions with the Copilot Tool",
+          "url": "https://youtube.com/watch?v=Xa8pjUqwfeo",
+          "views": 1059
+        }
+      ]
+    },
+    {
+      "name": "Shannon Mullins",
+      "appearances": 2,
+      "videos": [
+        {
+          "title": "Top 10 ways to automate manual BC processes and wow your clients",
+          "url": "https://youtube.com/watch?v=GiqsZxvQYjI",
+          "views": 258
+        },
+        {
+          "title": "Top 10 ways to automate manual BC processes and wow your clients",
+          "url": "https://youtube.com/watch?v=GiqsZxvQYjI",
+          "views": 258
         }
       ]
     },
@@ -201,24 +181,13 @@
       ]
     },
     {
-      "name": "Roberto Corella",
-      "appearances": 1,
-      "videos": [
-        {
-          "title": "Business Central MCP Server, standard and custom",
-          "url": "https://youtube.com/watch?v=rm-FstU_I80",
-          "views": 417
-        }
-      ]
-    },
-    {
       "name": "Bert Verbeek",
       "appearances": 1,
       "videos": [
         {
           "title": "From Zero to Agent Building agents in Business Central",
           "url": "https://youtube.com/watch?v=nbGw2g3KMXI",
-          "views": 377
+          "views": 384
         }
       ]
     },
@@ -230,6 +199,17 @@
           "title": "7 or so AI killer prompts to change your daily life as Functional Consultant",
           "url": "https://youtube.com/watch?v=rHFvEqg6DBk",
           "views": 309
+        }
+      ]
+    },
+    {
+      "name": "Jeremy Vyska",
+      "appearances": 1,
+      "videos": [
+        {
+          "title": "Markdown's Magical Mermaid",
+          "url": "https://youtube.com/watch?v=vJXsMHti1qU",
+          "views": 366
         }
       ]
     },
@@ -300,17 +280,6 @@
       ]
     },
     {
-      "name": "Shannon Mullins",
-      "appearances": 1,
-      "videos": [
-        {
-          "title": "Top 10 ways to automate manual BC processes and wow your clients",
-          "url": "https://youtube.com/watch?v=GiqsZxvQYjI",
-          "views": 258
-        }
-      ]
-    },
-    {
       "name": "David Singleton",
       "appearances": 1,
       "videos": [
@@ -328,7 +297,7 @@
         {
           "title": "Business Central's user interface is changing - align your app",
           "url": "https://youtube.com/watch?v=6uexvSpghtI",
-          "views": 621
+          "views": 622
         }
       ]
     },
@@ -350,7 +319,7 @@
         {
           "title": "Working with XML in AL",
           "url": "https://youtube.com/watch?v=3w018zjbUwQ",
-          "views": 5567
+          "views": 5569
         }
       ]
     },
@@ -384,39 +353,6 @@
           "title": "VS Code AL Extensions - 4",
           "url": "https://youtube.com/watch?v=28JghaJHNJ4",
           "views": 1323
-        }
-      ]
-    },
-    {
-      "name": "Bart Permentier",
-      "appearances": 1,
-      "videos": [
-        {
-          "title": "VS Code AL Extensions - 2",
-          "url": "https://youtube.com/watch?v=GJa9hh-MejE",
-          "views": 562
-        }
-      ]
-    },
-    {
-      "name": "Waldo",
-      "appearances": 1,
-      "videos": [
-        {
-          "title": "VS Code AL Extensions - 2",
-          "url": "https://youtube.com/watch?v=GJa9hh-MejE",
-          "views": 562
-        }
-      ]
-    },
-    {
-      "name": "Rasmus Aaen",
-      "appearances": 1,
-      "videos": [
-        {
-          "title": "VS Code AL Extensions - 2",
-          "url": "https://youtube.com/watch?v=GJa9hh-MejE",
-          "views": 562
         }
       ]
     },
@@ -465,5 +401,5 @@
       ]
     }
   ],
-  "total_speakers": 34
+  "total_speakers": 30
 }
