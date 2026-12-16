@@ -48,7 +48,6 @@ markmap:
 ## Power Platform
 ### 1. [Power Platform from the perspective of BC Development](https://youtube.com/watch?v=SPslb8X4WKY)
 ### 2. [Top 10 ways to automate manual BC processes and wow your clients](https://youtube.com/watch?v=GiqsZxvQYjI)
-### 3. [Top 10 ways to automate manual BC processes and wow your clients](https://youtube.com/watch?v=GiqsZxvQYjI)
 ## VSCode
 ### AL Extensions
 #### 1. [Business Central's user interface is changing - align your app](https://youtube.com/watch?v=6uexvSpghtI)

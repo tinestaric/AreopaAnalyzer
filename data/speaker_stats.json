@@ -43,7 +43,7 @@
         {
           "title": "Working with APIs",
           "url": "https://youtube.com/watch?v=-BLNMTf7r5k",
-          "views": 3133
+          "views": 3134
         }
       ]
     },
@@ -75,7 +75,7 @@
         {
           "title": "AI Enabled Delivery for Consultants",
           "url": "https://youtube.com/watch?v=IDYhxt-8ImI",
-          "views": 320
+          "views": 324
         },
         {
           "title": "Microsoft Copilot and AI: Finding a fit to business scenarios",
@@ -133,22 +133,6 @@
       ]
     },
     {
-      "name": "Shannon Mullins",
-      "appearances": 2,
-      "videos": [
-        {
-          "title": "Top 10 ways to automate manual BC processes and wow your clients",
-          "url": "https://youtube.com/watch?v=GiqsZxvQYjI",
-          "views": 258
-        },
-        {
-          "title": "Top 10 ways to automate manual BC processes and wow your clients",
-          "url": "https://youtube.com/watch?v=GiqsZxvQYjI",
-          "views": 258
-        }
-      ]
-    },
-    {
       "name": "Christoph Krieg",
       "appearances": 2,
       "videos": [
@@ -160,7 +144,7 @@
         {
           "title": "VS Code AL Extensions - 4",
           "url": "https://youtube.com/watch?v=28JghaJHNJ4",
-          "views": 1323
+          "views": 1325
         }
       ]
     },
@@ -187,7 +171,7 @@
         {
           "title": "From Zero to Agent Building agents in Business Central",
           "url": "https://youtube.com/watch?v=nbGw2g3KMXI",
-          "views": 384
+          "views": 390
         }
       ]
     },
@@ -209,7 +193,7 @@
         {
           "title": "Markdown's Magical Mermaid",
           "url": "https://youtube.com/watch?v=vJXsMHti1qU",
-          "views": 366
+          "views": 368
         }
       ]
     },
@@ -242,7 +226,7 @@
         {
           "title": "45 tips in 45 minutes",
           "url": "https://youtube.com/watch?v=1qgo6vGLuk4",
-          "views": 1961
+          "views": 1962
         }
       ]
     },
@@ -280,6 +264,17 @@
       ]
     },
     {
+      "name": "Shannon Mullins",
+      "appearances": 1,
+      "videos": [
+        {
+          "title": "Top 10 ways to automate manual BC processes and wow your clients",
+          "url": "https://youtube.com/watch?v=GiqsZxvQYjI",
+          "views": 258
+        }
+      ]
+    },
+    {
       "name": "David Singleton",
       "appearances": 1,
       "videos": [
@@ -308,7 +303,7 @@
         {
           "title": "AL Go for GitHub",
           "url": "https://youtube.com/watch?v=uq7Uuj1eIeU",
-          "views": 1048
+          "views": 1049
         }
       ]
     },
@@ -319,7 +314,7 @@
         {
           "title": "Working with XML in AL",
           "url": "https://youtube.com/watch?v=3w018zjbUwQ",
-          "views": 5569
+          "views": 5570
         }
       ]
     },
@@ -341,7 +336,7 @@
         {
           "title": "VS Code AL Extensions - 4",
           "url": "https://youtube.com/watch?v=28JghaJHNJ4",
-          "views": 1323
+          "views": 1325
         }
       ]
     },
@@ -352,7 +347,7 @@
         {
           "title": "VS Code AL Extensions - 4",
           "url": "https://youtube.com/watch?v=28JghaJHNJ4",
-          "views": 1323
+          "views": 1325
         }
       ]
     },
