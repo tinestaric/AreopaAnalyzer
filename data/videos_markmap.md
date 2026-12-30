@@ -10,15 +10,13 @@ markmap:
 
 ## AI
 ### Dev Tools
-#### 1. [How to be a Prompt Engineer](https://youtube.com/watch?v=q8xpDwjyNLY)
 ### Agent Building
 #### 1. [From Zero to Agent Building agents in Business Central](https://youtube.com/watch?v=nbGw2g3KMXI)
 #### 2. [Developing Generative AI for Extensions with the Copilot Tool](https://youtube.com/watch?v=Xa8pjUqwfeo)
 ### Business Use
 #### 1. [AI Enabled Delivery for Consultants](https://youtube.com/watch?v=IDYhxt-8ImI)
 #### 2. [7 or so AI killer prompts to change your daily life as Functional Consultant](https://youtube.com/watch?v=rHFvEqg6DBk)
-#### 3. [How to be a Prompt Engineer](https://youtube.com/watch?v=q8xpDwjyNLY)
-#### 4. [Microsoft Copilot and AI: Finding a fit to business scenarios](https://youtube.com/watch?v=soLPYfN62dE)
+#### 3. [Microsoft Copilot and AI: Finding a fit to business scenarios](https://youtube.com/watch?v=soLPYfN62dE)
 ## AL
 ### 1. [Working with XML in AL](https://youtube.com/watch?v=3w018zjbUwQ)
 ### Telemetry
@@ -36,6 +34,7 @@ markmap:
 #### 2. [Working with APIs](https://youtube.com/watch?v=-BLNMTf7r5k)
 ### Dataverse
 #### 1. [Virtual Entities – Enable Low Coding Apps To Interact With Business Central](https://youtube.com/watch?v=Ufnvk0HaiPM)
+#### 2. [Virtual Entities – Enable Low Coding Apps To Interact With Business Central](https://youtube.com/watch?v=Ufnvk0HaiPM)
 ### Azure
 #### 1. [Creating high performance low-code workflows for BC what's new in Azure Log](https://youtube.com/watch?v=5AXEw5G2wS4)
 #### 2. [Calculating Azure Cost by Using Pricing API, a Command Line Tool and Excel](https://youtube.com/watch?v=_2vyg8PhxVY)
@@ -47,7 +46,6 @@ markmap:
 ### 1. [Power BI and Business Central Deep Dive, Tips and Tricks](https://youtube.com/watch?v=eVVSUa5l4kE)
 ## Power Platform
 ### 1. [Power Platform from the perspective of BC Development](https://youtube.com/watch?v=SPslb8X4WKY)
-### 2. [Top 10 ways to automate manual BC processes and wow your clients](https://youtube.com/watch?v=GiqsZxvQYjI)
 ## VSCode
 ### AL Extensions
 #### 1. [Business Central's user interface is changing - align your app](https://youtube.com/watch?v=6uexvSpghtI)

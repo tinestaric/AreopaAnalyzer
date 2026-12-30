@@ -75,7 +75,7 @@
         {
           "title": "AI Enabled Delivery for Consultants",
           "url": "https://youtube.com/watch?v=IDYhxt-8ImI",
-          "views": 325
+          "views": 326
         },
         {
           "title": "Microsoft Copilot and AI: Finding a fit to business scenarios",
@@ -97,22 +97,6 @@
           "title": "What's new in Business Central 2020 Wave 1 YouTube",
           "url": "https://youtube.com/watch?v=VDhgV67EG4U",
           "views": 1450
-        }
-      ]
-    },
-    {
-      "name": "Tine Starič",
-      "appearances": 2,
-      "videos": [
-        {
-          "title": "Power Platform from the perspective of BC Development",
-          "url": "https://youtube.com/watch?v=SPslb8X4WKY",
-          "views": 361
-        },
-        {
-          "title": "How to be a Prompt Engineer",
-          "url": "https://youtube.com/watch?v=q8xpDwjyNLY",
-          "views": 603
         }
       ]
     },
@@ -149,6 +133,22 @@
       ]
     },
     {
+      "name": "Gabor Faludi",
+      "appearances": 2,
+      "videos": [
+        {
+          "title": "Virtual Entities – Enable Low Coding Apps To Interact With Business Central",
+          "url": "https://youtube.com/watch?v=Ufnvk0HaiPM",
+          "views": 833
+        },
+        {
+          "title": "Virtual Entities – Enable Low Coding Apps To Interact With Business Central",
+          "url": "https://youtube.com/watch?v=Ufnvk0HaiPM",
+          "views": 833
+        }
+      ]
+    },
+    {
       "name": "Jon Long",
       "appearances": 2,
       "videos": [
@@ -171,7 +171,7 @@
         {
           "title": "From Zero to Agent Building agents in Business Central",
           "url": "https://youtube.com/watch?v=nbGw2g3KMXI",
-          "views": 395
+          "views": 397
         }
       ]
     },
@@ -183,6 +183,17 @@
           "title": "7 or so AI killer prompts to change your daily life as Functional Consultant",
           "url": "https://youtube.com/watch?v=rHFvEqg6DBk",
           "views": 310
+        }
+      ]
+    },
+    {
+      "name": "Tine Starič",
+      "appearances": 1,
+      "videos": [
+        {
+          "title": "Power Platform from the perspective of BC Development",
+          "url": "https://youtube.com/watch?v=SPslb8X4WKY",
+          "views": 361
         }
       ]
     },
@@ -226,7 +237,7 @@
         {
           "title": "45 tips in 45 minutes",
           "url": "https://youtube.com/watch?v=1qgo6vGLuk4",
-          "views": 1962
+          "views": 1964
         }
       ]
     },
@@ -260,17 +271,6 @@
           "title": "Creating high performance low-code workflows for BC what's new in Azure Log",
           "url": "https://youtube.com/watch?v=5AXEw5G2wS4",
           "views": 307
-        }
-      ]
-    },
-    {
-      "name": "Shannon Mullins",
-      "appearances": 1,
-      "videos": [
-        {
-          "title": "Top 10 ways to automate manual BC processes and wow your clients",
-          "url": "https://youtube.com/watch?v=GiqsZxvQYjI",
-          "views": 258
         }
       ]
     },
@@ -352,17 +352,6 @@
       ]
     },
     {
-      "name": "Gabor Faludi",
-      "appearances": 1,
-      "videos": [
-        {
-          "title": "Virtual Entities – Enable Low Coding Apps To Interact With Business Central",
-          "url": "https://youtube.com/watch?v=Ufnvk0HaiPM",
-          "views": 833
-        }
-      ]
-    },
-    {
       "name": "Steven Renders",
       "appearances": 1,
       "videos": [
@@ -396,5 +385,5 @@
       ]
     }
   ],
-  "total_speakers": 30
+  "total_speakers": 29
 }
